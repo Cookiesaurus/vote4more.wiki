@@ -41,7 +41,7 @@ Returns one or more Voter objects. If no parameter is given, returns all Voters.
 | Meta | Value |
 | ---- | ----- |
 | Authorization | *Required* |
-| Method | `GET` |
+| Method | `UPDATE` |
 
 Updates one or more Voters by adding one or more Groups. Returns number of records updated. If no Voter ID is given, updates all Voters; if no Group ID is given, updates with all Groups.
 
@@ -75,7 +75,7 @@ Updates one or more Voters by adding one or more Groups. Returns number of recor
 | Meta | Value |
 | ---- | ----- |
 | Authorization | *Required* |
-| Method | `GET` |
+| Method | `UPDATE` |
 
 Updates one or more Voters by removing one or more Groups. Returns number of records updated. If no Voter ID is given, removes given Groups from all Voters; if no Group ID is given, removes given Voters from all Groups.
 
