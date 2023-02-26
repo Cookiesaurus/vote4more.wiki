@@ -9,7 +9,7 @@
 | Authorization | *Required* |
 | Method | `GET` |
 
-Returns one or more Voter objects. If no parameters are given, returns all Voters.
+Returns one or more Voter objects. If no parameter is given, returns all Voters.
 
 ### Returns
 
