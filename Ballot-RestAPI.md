@@ -25,10 +25,7 @@
 
 Inserts a ballot into the database.
 
-#### Returns
-```json
-{
-  "status": 200,
-  "message": "ok"
-}
-```
+### Returns
+
+- Default Success Response
+- 
