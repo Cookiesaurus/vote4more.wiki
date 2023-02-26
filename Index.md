@@ -16,8 +16,10 @@ The following are generic error responses called by several functions throughout
 }
 ```
 
+_Note: The highlighted JSON is not actually invalid._
+
 ### Default Id Not Found Res
-Where *errMsg* is a parameter sent from the calling function.
+Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
 {
   "status": 404
@@ -26,7 +28,7 @@ Where *errMsg* is a parameter sent from the calling function.
 ```
 
 ### Default Bad Request Res
-Where *errMsg* is a parameter sent from the calling function.
+Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
 {
   "status": 400
@@ -35,7 +37,7 @@ Where *errMsg* is a parameter sent from the calling function.
 ```
 
 ### Default Unauthorized Interaction Res
-Where *errMsg* is a parameter sent from the calling function.
+Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
 {
   "status": 401
