@@ -30,6 +30,7 @@ Inserts a ballot into the database.
 - Default Success Res
 - Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
 ### Default Id Not Found Example
 ```json
@@ -70,6 +71,7 @@ Updates an existing ballot in the database.
 - Default Success Res
 - Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
 ### getBallot(...args)
 
@@ -89,6 +91,7 @@ Returns a specific ballot object.
 - Default Success Res **with payload, see example below**
 - Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
 - Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
 #### Success Example
 ```json
@@ -115,6 +118,7 @@ Returns all ballots.
 ### Returns
 
 - Default Success Res **with payload, see example below**
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
 #### Success Example
 ```json
@@ -146,3 +150,4 @@ Deletes an existing ballot in the database.
 
 - Default Success Res **If a given id isn't found, success is still returned as the entity does not exists.**
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
