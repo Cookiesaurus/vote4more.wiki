@@ -1,5 +1,3 @@
-## Voter RestAPI Documentation
-
 ### getVoters(...args)
 
 | Parameter Name | Data Type |
