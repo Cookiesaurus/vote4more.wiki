@@ -2,14 +2,33 @@
 
 ### createBallot()
 
-| Name | Description |
+| Parameter Name | Data Type |
 | ---- | ----------- |
-| | |
-| | |
-| | |
-| | |
-| | |
+| title | `string` |
+| creationDate | `string` |
+| openingDate | `string` |
+| completionDate | `string` |
+| ownerId | `number` |
+| contributors | `Array<number>` |
+| status | `string` |
+| location | `string` |
+| voted | `Array<number>` |
+| groups | `Array<number>` |
+| content | `string` |
+| isMajority | `boolean` |
+| enableWriteIn | `boolean` |
 
-title: `string`, creationDate: `string`, openingDate: `string`, completionDate: `string`, ownerId: `number`, contributors: `Array<number>`, status: `string`, location: `string`, votes: `Array<number>`, voted: `Array<number>`, groups: `Array<number>`, content: `string`, isMajority: `boolean`, enableWriteIn: `boolean`)
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
 
+Inserts a ballot into the database.
 
+#### Returns
+```json
+{
+  "status": 200,
+  "message": "ok"
+}
+```
