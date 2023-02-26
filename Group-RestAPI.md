@@ -58,9 +58,7 @@ Updates one or more Groups by adding one or more Ballots. Returns number of reco
   "status": 200
   "message": "ok",
   "body": {
-    "groups": [
-      // Serialized Group objects
-    ]
+    "records": x
   }
 }
 ```
@@ -77,7 +75,7 @@ Updates one or more Groups by adding one or more Ballots. Returns number of reco
 | Authorization | *Required* |
 | Method | `GET` |
 
-Updates one or more Voters by removing one or more Groups. Returns number of records updated. If no Voter ID is given, removes given Groups from all Voters; if no Group ID is given, removes given Voters from all Groups.
+Updates one or more Groups by removing one or more Ballots. Returns number of records updated. If no Group names are given, removes given Ballots from all Groups; if no Ballot ID is given, removes all Ballots from given Groups.
 
 ### Returns
 
@@ -92,7 +90,7 @@ Updates one or more Voters by removing one or more Groups. Returns number of rec
   "status": 200
   "message": "ok",
   "body": {
-    "groups": x
+    "records": x
   }
 }
 ```
