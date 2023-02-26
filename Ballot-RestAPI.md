@@ -1,6 +1,6 @@
 ## Ballot RestAPI Documentation
 
-### createBallot()
+### createBallot(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -38,3 +38,53 @@ Inserts a ballot into the database.
   "msg": "Unable to find the given group with an id of 2."
 }
 ```
+
+### updateBallot(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| id | `number` |
+| title | `string` |
+| creationDate | `string` |
+| openingDate | `string` |
+| completionDate | `string` |
+| ownerId | `number` |
+| contributors | `Array<number>` |
+| status | `string` |
+| location | `string` |
+| voted | `Array<number>` |
+| groups | `Array<number>` |
+| content | `string` |
+| isMajority | `boolean` |
+| enableWriteIn | `boolean` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
+
+Updates an existing ballot in the database.
+
+### Returns
+
+- Default Success Res
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+
+### deleteBallot(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| id | `number` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
+
+Deletes an existing ballot in the database.
+
+### Returns
+
+- Default Success Res **If a given id isn't found, success is still returned as the entity does not exists.**
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
