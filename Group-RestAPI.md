@@ -1,4 +1,4 @@
-### getGroups(...args)
+## getGroups(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -31,7 +31,7 @@ Returns one or more Group objects. If no parameter is given, returns all Groups.
 }
 ```
 
-### addBallots(...args)
+## addBallots(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -63,7 +63,7 @@ Updates one or more Groups by adding one or more Ballots. Returns number of reco
 }
 ```
 
-### removeBallots(...args)
+## removeBallots(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
