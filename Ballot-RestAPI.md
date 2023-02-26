@@ -94,7 +94,7 @@ Updates an existing ballot in the database.
   "status": 200
   "message": "ok",
   "body": {
-    ballot: {
+    "ballot": {
       // Serialized ballot object
     }
   }
