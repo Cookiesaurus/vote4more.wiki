@@ -1,5 +1,3 @@
-## Vote RestAPI Documentation
-
 ### createVote(...args)
 
 | Parameter Name | Data Type |
