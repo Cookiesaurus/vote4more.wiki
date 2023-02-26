@@ -14,6 +14,9 @@
 
 Inserts a Vote into the database associated with a Ballot.
 
+### Constraints
+- *ballotId* must reference an existing ballot.
+
 ### Returns
 
 - Default Success Res
@@ -42,6 +45,9 @@ Inserts a Vote into the database associated with a Ballot.
 | Method | `POST` |
 
 Updates an existing Vote in the database.
+
+### Contraints
+- *ballotId* must reference an existing ballotId.
 
 ### Returns
 
@@ -95,6 +101,9 @@ Returns a specific Vote object.
 | Method | `GET` |
 
 Returns all Votes associated with a single Ballot.
+
+### Constraints
+- *ballotId* must reference an existing ballot.
 
 ### Returns
 
