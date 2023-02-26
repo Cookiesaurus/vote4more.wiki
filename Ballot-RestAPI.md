@@ -27,8 +27,9 @@ Inserts a ballot into the database.
 
 ### Returns
 
-- Default Success Response
-- Default Id Not Found (`Unable to find the given ${type} with an id of ${id}.`)
+- Default Success Res
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
 
 ### Default Id Not Found Example
 ```json
