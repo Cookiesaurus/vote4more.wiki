@@ -12,7 +12,7 @@
 | Authorization | *Required* |
 | Method | `POST` |
 
-Inserts a vote into the database associated with a ballot
+Inserts a Vote into the database associated with a Ballot.
 
 ### Returns
 
@@ -41,7 +41,7 @@ Inserts a vote into the database associated with a ballot
 | Authorization | *Required* |
 | Method | `POST` |
 
-Updates an existing vote in the database.
+Updates an existing Vote in the database.
 
 ### Returns
 
@@ -61,7 +61,7 @@ Updates an existing vote in the database.
 | Authorization | *Required* |
 | Method | `GET` |
 
-Returns a specific vote object.
+Returns a specific Vote object.
 
 ### Returns
 
@@ -94,7 +94,7 @@ Returns a specific vote object.
 | Authorization | *Required* |
 | Method | `GET` |
 
-Returns all votes associated with a single ballot.
+Returns all Votes associated with a single Ballot.
 
 ### Returns
 
@@ -108,7 +108,7 @@ Returns all votes associated with a single ballot.
   "message": "ok",
   "body": {
     "votes": [
-      // Serialized vote objects
+      // Serialized Vote objects
     ]
   }
 }
@@ -125,7 +125,7 @@ Returns all votes associated with a single ballot.
 | Authorization | *Required* |
 | Method | `DELETE` |
 
-Deletes an existing vote in the database.
+Deletes an existing Vote in the database.
 
 ### Returns
 
