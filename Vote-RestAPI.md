@@ -1,1 +1,134 @@
-...
+## Vote RestAPI Documentation
+
+### createVote(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| ballotId | `number` |
+| content| `string` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
+
+Inserts a vote into the database associated with a ballot
+
+### Returns
+
+- Default Success Res
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
+
+### Default Id Not Found Example
+```json
+{
+  "status": 404
+  "msg": "Unable to find the given ballot with an id of 2."
+}
+```
+
+### updateVote(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| ballotId | `number` |
+| content | `string` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
+
+Updates an existing vote in the database.
+
+### Returns
+
+- Default Success Res
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
+
+### getVote(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| id | `number` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `GET` |
+
+Returns a specific vote object.
+
+### Returns
+
+- Default Success Res **with payload, see example below**
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
+
+#### Success Example
+```json
+{
+  "status": 200
+  "message": "ok",
+  "body": {
+    "vote": {
+      // Serialized vote object members
+    }
+  }
+}
+```
+
+### getVotes(...args)
+
+| Parameter Name | Data Type |
+| --- | --- |
+| ballotId | `number` | 
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `GET` |
+
+Returns all votes associated with a single ballot.
+
+### Returns
+
+- Default Success Res **with payload, see example below**
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
+
+#### Success Example
+```json
+{
+  "status": 200
+  "message": "ok",
+  "body": {
+    "votes": [
+      // Serialized vote objects
+    ]
+  }
+}
+```
+
+### deleteVote(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| id | `number` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `DELETE` |
+
+Deletes an existing vote in the database.
+
+### Returns
+
+- Default Success Res **If a given id isn't found, success is still returned as the entity does not exists.**
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
