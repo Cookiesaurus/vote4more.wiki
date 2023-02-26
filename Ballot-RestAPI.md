@@ -25,6 +25,13 @@
 
 Inserts a ballot into the database.
 
+### Constraints
+- *creationDate* must occur before the *openingDate*.
+- *openingDate* must occur before the *completionDate*.
+- *ownerId* must reference an existing employee.
+- *contributors* can be empty or must reference employees that exists within the database.
+- *groups* must reference existing groups.
+
 ### Returns
 
 - Default Success Res
@@ -66,6 +73,14 @@ Inserts a ballot into the database.
 
 Updates an existing Ballot in the database.
 
+### Constraints
+- *id* must reference an existing ballot.
+- *creationDate* must occur before the *openingDate*.
+- *openingDate* must occur before the *completionDate*.
+- *ownerId* must reference an existing employee.
+- *contributors* can be empty or must reference employees that exists within the database.
+- *groups* must reference existing groups.
+
 ### Returns
 
 - Default Success Res
@@ -85,6 +100,9 @@ Updates an existing Ballot in the database.
 | Method | `GET` |
 
 Returns a specific Ballot object.
+
+### Constraints
+- *id* must reference an existing ballot.
 
 ### Returns
 
