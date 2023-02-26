@@ -71,6 +71,39 @@ Updates an existing ballot in the database.
 - Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
 
+### getBallot(...args)
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| id | `number` |
+
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
+
+### Returns
+
+- Default Success Res **with payload, see example below**
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+
+#### Example
+```json
+{
+  "status": 200
+  "message": "ok",
+  "body": {
+    ballot: {
+      // Serialized ballot object
+    }
+  }
+}
+```
+
+### getBallots()
+
+
 ### deleteBallot(...args)
 
 | Parameter Name | Data Type |
