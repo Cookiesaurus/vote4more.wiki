@@ -15,7 +15,6 @@
 | voted | `Array<number>` |
 | groups | `Array<number>` |
 | content | `string` |
-| isMajority | `boolean` |
 | enableWriteIn | `boolean` |
 
 | Meta | Value |
@@ -63,7 +62,6 @@ Inserts a ballot into the database.
 | voted | `Array<number>` |
 | groups | `Array<number>` |
 | content | `string` |
-| isMajority | `boolean` |
 | enableWriteIn | `boolean` |
 
 | Meta | Value |
