@@ -16,8 +16,6 @@ The following are generic error responses called by several functions throughout
 }
 ```
 
-_Note: The highlighted JSON is not actually invalid._
-
 ### Default Id Not Found Res
 Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
@@ -44,3 +42,5 @@ Where *errMsg* is a string literal parameter sent from the calling function.
   "message": errMsg
 }
 ```
+
+_Note: The highlighted JSON is not actually invalid._
