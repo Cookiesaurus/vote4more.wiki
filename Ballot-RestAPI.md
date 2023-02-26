@@ -35,7 +35,7 @@ Inserts a ballot into the database.
 
 - Default Success Res
 - Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
-- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.` or errMsg: `A specific message from a failure of the constraints`)
 - Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
 ### Default Id Not Found Example
@@ -43,6 +43,13 @@ Inserts a ballot into the database.
 {
   "status": 404
   "msg": "Unable to find the given group with an id of 2."
+}
+```
+### Bad Request from Failed Constraint
+```json
+{
+  "status": 400
+  "msg": "The following field openingDate was set to occur before completionDate."
 }
 ```
 
