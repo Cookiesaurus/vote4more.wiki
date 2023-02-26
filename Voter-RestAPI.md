@@ -1,4 +1,4 @@
-### getVoters(...args)
+## getVoters(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -31,7 +31,7 @@ Returns one or more Voter objects. If no parameter is given, returns all Voters.
 }
 ```
 
-### addGroups(...args)
+## addGroups(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -65,7 +65,7 @@ Updates one or more Voters by adding one or more Groups. Returns number of recor
 }
 ```
 
-### removeGroups(...args)
+## removeGroups(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
