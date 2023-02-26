@@ -1,5 +1,3 @@
-## Ballot RestAPI Documentation
-
 ### createBallot(...args)
 
 | Parameter Name | Data Type |
