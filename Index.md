@@ -1,3 +1,5 @@
+### Vote4More Documentation Homepage
+
 The following are generic error responses called by several functions throughout the application:
 
 ### Default Success Res
