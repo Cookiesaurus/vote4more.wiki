@@ -3,7 +3,6 @@
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | ids | `Array<voterId>` |
-| groups | `Array<Group>` |
 
 | Meta | Value |
 | ---- | ----- |
@@ -37,7 +36,7 @@ Returns one or more Voter objects. If no parameters are given, returns all Voter
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | ids | `Array<voterId>` |
-| groups | `Array<Group>` |
+| groups | `Array<groupName>` |
 
 | Meta | Value |
 | ---- | ----- |
@@ -71,7 +70,7 @@ Updates one or more Voters by adding one or more Groups. Returns number of recor
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | ids | `Array<voterId>` |
-| groups | `Array<Group>` |
+| groups | `Array<groupName>` |
 
 | Meta | Value |
 | ---- | ----- |
