@@ -1,39 +1,101 @@
 ## Voter RestAPI Documentation
 
-### createBallot()
+### getVoters(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
-| title | `string` |
-| creationDate | `string` |
-| openingDate | `string` |
-| completionDate | `string` |
-| ownerId | `number` |
-| contributors | `Array<number>` |
-| status | `string` |
-| location | `string` |
-| voted | `Array<number>` |
-| groups | `Array<number>` |
-| content | `string` |
-| isMajority | `boolean` |
-| enableWriteIn | `boolean` |
+| ids | `Array<voterId>` |
+| groups | `Array<Group>` |
 
 | Meta | Value |
 | ---- | ----- |
 | Authorization | *Required* |
-| Method | `POST` |
+| Method | `GET` |
 
-Inserts a ballot into the database.
+Returns one or more Voter objects. If no parameters are given, returns all Voters.
 
 ### Returns
 
-- Default Success Response
-- Default Id Not Found (`Unable to find the given ${type} with an id of ${id}.`)
+- Default Success Res **with payload, see example below**
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
+- Default Unauthorized Interaction Res *(This will be returned if the user is not logged in.)*
 
-### Default Id Not Found Example
+#### Success Example
 ```json
 {
-  "status": 404
-  "msg": "Unable to find the given group with an id of 2."
+  "status": 200
+  "message": "ok",
+  "body": {
+    "voters": [
+      // Serialized Voter objects
+    ]
+  }
+}
+```
+
+### addGroups(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| ids | `Array<voterId>` |
+| groups | `Array<Group>` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `GET` |
+
+Updates one or more Voters by adding one or more Groups. Returns number of records updated. If no Voter ID is given, updates all Voters; if no Group ID is given, updates with all Groups.
+
+### Returns
+
+- Default Success Res **with payload, see example below**
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
+- Default Unauthorized Interaction Res *(This will be returned if the user is not logged in.)*
+
+#### Success Example
+```json
+{
+  "status": 200
+  "message": "ok",
+  "body": {
+    "voters": [
+      // Serialized Voter objects
+    ]
+  }
+}
+```
+
+### removeGroups(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| ids | `Array<voterId>` |
+| groups | `Array<Group>` |
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `GET` |
+
+Updates one or more Voters by removing one or more Groups. Returns number of records updated. If no Voter ID is given, removes given Groups from all Voters; if no Group ID is given, removes given Voters from all Groups.
+
+### Returns
+
+- Default Success Res **with payload, see example below**
+- Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
+- Default Unauthorized Interaction Res *(This will be returned if the user is not logged in.)*
+
+#### Success Example
+```json
+{
+  "status": 200
+  "message": "ok",
+  "body": {
+    "voters": x
+  }
 }
 ```
