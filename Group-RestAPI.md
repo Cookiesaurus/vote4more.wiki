@@ -73,7 +73,7 @@ Updates one or more Groups by adding one or more Ballots. Returns number of reco
 | Meta | Value |
 | ---- | ----- |
 | Authorization | *Required* |
-| Method | `GET` |
+| Method | `UPDATE` |
 
 Updates one or more Groups by removing one or more Ballots. Returns number of records updated. If no Group names are given, removes given Ballots from all Groups; if no Ballot ID is given, removes all Ballots from given Groups.
 
