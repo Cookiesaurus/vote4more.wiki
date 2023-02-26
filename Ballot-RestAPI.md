@@ -72,30 +72,32 @@ Updates an existing ballot in the database.
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
 
 ### getBallot(...args)
+
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | id | `number` |
 
-
 | Meta | Value |
 | ---- | ----- |
 | Authorization | *Required* |
-| Method | `POST` |
+| Method | `GET` |
+
+Returns a specific ballot object.
 
 ### Returns
 
 - Default Success Res **with payload, see example below**
 - Default Id Not Found Res (errMsg: `Unable to find the given ${type} with an id of ${id}.`)
-- Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
 
-#### Example
+#### Success Example
 ```json
 {
   "status": 200
   "message": "ok",
   "body": {
     "ballot": {
-      // Serialized ballot object
+      // Serialized ballot object members
     }
   }
 }
@@ -103,6 +105,29 @@ Updates an existing ballot in the database.
 
 ### getBallots()
 
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `GET` |
+
+Returns all ballots.
+
+### Returns
+
+- Default Success Res **with payload, see example below**
+
+#### Success Example
+```json
+{
+  "status": 200
+  "message": "ok",
+  "body": {
+    "ballots": [
+      // Serialized ballot objects
+    ]
+  }
+}
+```
 
 ### deleteBallot(...args)
 
@@ -113,7 +138,7 @@ Updates an existing ballot in the database.
 | Meta | Value |
 | ---- | ----- |
 | Authorization | *Required* |
-| Method | `POST` |
+| Method | `DELETE` |
 
 Deletes an existing ballot in the database.
 
