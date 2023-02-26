@@ -28,4 +28,12 @@ Inserts a ballot into the database.
 ### Returns
 
 - Default Success Response
-- Default Id Not Found (`Unable to find the given ${type} with an id of ${id}`)
+- Default Id Not Found (`Unable to find the given ${type} with an id of ${id}.`)
+
+### Default Id Not Found Example
+```json
+{
+  "status": 404
+  "msg": "Unable to find the given group with an id of 2."
+}
+```
