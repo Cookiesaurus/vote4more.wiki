@@ -64,7 +64,7 @@ Inserts a ballot into the database.
 | Authorization | *Required* |
 | Method | `POST` |
 
-Updates an existing ballot in the database.
+Updates an existing Ballot in the database.
 
 ### Returns
 
@@ -84,7 +84,7 @@ Updates an existing ballot in the database.
 | Authorization | *Required* |
 | Method | `GET` |
 
-Returns a specific ballot object.
+Returns a specific Ballot object.
 
 ### Returns
 
@@ -100,7 +100,7 @@ Returns a specific ballot object.
   "message": "ok",
   "body": {
     "ballot": {
-      // Serialized ballot object members
+      // Serialized Ballot object members
     }
   }
 }
@@ -113,7 +113,7 @@ Returns a specific ballot object.
 | Authorization | *Required* |
 | Method | `GET` |
 
-Returns all ballots.
+Returns all Ballots.
 
 ### Returns
 
@@ -127,7 +127,7 @@ Returns all ballots.
   "message": "ok",
   "body": {
     "ballots": [
-      // Serialized ballot objects
+      // Serialized Ballot objects
     ]
   }
 }
@@ -144,7 +144,7 @@ Returns all ballots.
 | Authorization | *Required* |
 | Method | `DELETE` |
 
-Deletes an existing ballot in the database.
+Deletes an existing Ballot in the database.
 
 ### Returns
 
