@@ -58,9 +58,7 @@ Updates one or more Voters by adding one or more Groups. Returns number of recor
   "status": 200
   "message": "ok",
   "body": {
-    "voters": [
-      // Serialized Voter objects
-    ]
+    "records": x
   }
 }
 ```
@@ -92,7 +90,7 @@ Updates one or more Voters by removing one or more Groups. Returns number of rec
   "status": 200
   "message": "ok",
   "body": {
-    "voters": x
+    "records": x
   }
 }
 ```
