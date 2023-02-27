@@ -1,4 +1,4 @@
-### createVote(...args)
+## createVote(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -30,7 +30,7 @@ Inserts a Vote into the database associated with a Ballot.
 }
 ```
 
-### updateVote(...args)
+## updateVote(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -54,7 +54,7 @@ Updates an existing Vote in the database.
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
 - Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
-### getVote(...args)
+## getVote(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -87,7 +87,7 @@ Returns a specific Vote object.
 }
 ```
 
-### getVotes(...args)
+## getVotes(...args)
 
 | Parameter Name | Data Type |
 | --- | --- |
@@ -121,7 +121,7 @@ Returns all Votes associated with a single Ballot.
 }
 ```
 
-### deleteVote(...args)
+## deleteVote(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
