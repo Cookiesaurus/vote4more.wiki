@@ -1,7 +1,4 @@
-## Employee RestAPI Documentation
-
-
-### addBallotID()
+## addBallotID()
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -46,7 +43,7 @@ Adds all of the ballotIDs in the array to the array of Employee and skips over i
 }
 ```
 
-### removeBallotID()
+## removeBallotID()
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -90,7 +87,7 @@ Removes all ballotIDs that match between the ballotIDArray and the array of Empl
   "msg": "Unable to perform action with current authorization level"
 }
 ```
-### replaceBallotID()
+## replaceBallotID()
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -134,7 +131,7 @@ Completely replaces the array within Employee with the array passed in
   "msg": "Unable to perform action with current authorization level"
 }
 ```
-### getEmployeeBallots()
+## getEmployeeBallots()
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
