@@ -1,4 +1,4 @@
-### createBallot(...args)
+## createBallot(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -51,7 +51,7 @@ Inserts a ballot into the database.
 }
 ```
 
-### updateBallot(...args)
+## updateBallot(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
@@ -127,7 +127,7 @@ Returns a specific Ballot object.
 }
 ```
 
-### getBallots()
+## getBallots()
 
 | Meta | Value |
 | ---- | ----- |
@@ -154,7 +154,7 @@ Returns all Ballots.
 }
 ```
 
-### deleteBallot(...args)
+## deleteBallot(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
