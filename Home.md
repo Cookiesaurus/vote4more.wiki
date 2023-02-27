@@ -1,5 +1,5 @@
-## Generic Error Responses
-The following are generic error responses called by several functions throughout the application:
+## Generic Responses
+The following are generic responses called by several functions throughout the application:
 ### Default Success Res
 ```json
 {
