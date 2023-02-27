@@ -1,5 +1,3 @@
-### Vote4More Documentation Homepage
-
 ## Generic Error Responses
 The following are generic error responses called by several functions throughout the application:
 ### Default Success Res
