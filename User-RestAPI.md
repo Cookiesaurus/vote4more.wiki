@@ -1,4 +1,6 @@
 ## createUser() 
+| Parameter Name | Data Type |
+| ---- | ----------- |c
 | id | `number` |
 | firstName | `string` |
 | lastName | `string` |
@@ -14,6 +16,8 @@ Creates a user
 
 
 ## getUser()
+| Parameter Name | Data Type |
+| ---- | ----------- |
 | id | `number` |
 
 Gets a user
@@ -23,6 +27,8 @@ Gets a user
 - Default Success Response
 
 ## getUsers() 
+| Parameter Name | Data Type |
+| ---- | ----------- |
 | array[id] | `Array<number>` |
 
 Gets multiple users from a user array
@@ -32,6 +38,8 @@ Gets multiple users from a user array
 - Default Success Response
 
 ## updateUser() 
+| Parameter Name | Data Type |
+| ---- | ----------- |
 | id | `number` |
 | attribute | `string` |
 | newValue | `string` |
@@ -43,6 +51,8 @@ Updates a field of a given user
 - Default Success Response
 
 ## deleteUser()
+| Parameter Name | Data Type |
+| ---- | ----------- |
 | id | `number` |
 
 Deletes a user
@@ -52,6 +62,8 @@ Deletes a user
 - Default Success Response
 
 ## upgradeVoter()
+| Parameter Name | Data Type |
+| ---- | ----------- |
 | id | `number` |
 
 Upgrades a voter into an employee
@@ -61,6 +73,8 @@ Upgrades a voter into an employee
 - Default Success Response
 
 ## upgradeEmployee()
+| Parameter Name | Data Type |
+| ---- | ----------- |
 | id | `number` |
 
 Upgrades an employee into an admin
