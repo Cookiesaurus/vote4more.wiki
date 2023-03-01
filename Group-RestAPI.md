@@ -1,4 +1,19 @@
+## createGroup(...args)
+| Parameter Name | Data Type | 
+| ----- | ------ |
+|groupName|`String`|
 
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `POST` |
+
+Creates a group.
+
+### Returns
+- Default Success Res
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`)
+- Default Unauthorized Interaction Res *(This will be returned if the user is not logged in.)*
 
 ## getGroups(...args)
 
