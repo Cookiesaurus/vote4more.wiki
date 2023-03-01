@@ -9,7 +9,7 @@
 | isActive | `boolean` |
 | type | `number from 0-3` |
 
-Creates a user
+Creates a user.
 ### Returns
 
 - Default Success Response
@@ -20,7 +20,7 @@ Creates a user
 | ---- | ----------- |
 | id | `number` |
 
-Gets a user
+Returns a user record.
 
 ### Returns
 
@@ -31,7 +31,7 @@ Gets a user
 | ---- | ----------- |
 | array[id] | `Array<number>` |
 
-Gets multiple users from a user array
+Gets multiple users from a user array.
 
 ### Returns
 
@@ -44,7 +44,7 @@ Gets multiple users from a user array
 | attribute | `string` |
 | newValue | `string` |
 
-Updates a field of a given user
+Updates a field of a given user.
 
 ### Returns
 
@@ -55,7 +55,7 @@ Updates a field of a given user
 | ---- | ----------- |
 | id | `number` |
 
-Deletes a user
+Deletes a user.
 
 ### Returns
 
@@ -66,7 +66,7 @@ Deletes a user
 | ---- | ----------- |
 | id | `number` |
 
-Upgrades a voter into an employee
+Upgrades a voter into an employee.
 
 ### Returns
 
@@ -77,7 +77,7 @@ Upgrades a voter into an employee
 | ---- | ----------- |
 | id | `number` |
 
-Upgrades an employee into an admin
+Upgrades an employee into an admin.
 
 ### Returns
 
