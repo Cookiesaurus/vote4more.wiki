@@ -47,3 +47,22 @@ Returns one or more Group objects. If no parameter is given, returns all Groups.
   }
 }
 ```
+
+## updateGroup(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| groupId | `number` |
+| groupName | `string` | 
+
+| Meta | Value |
+| ---- | ----- |
+| Authorization | *Required* |
+| Method | `GET` |
+
+Updates the name of a given group.
+
+### Returns
+- Default Success Res
+- Default Bad Request Res (errMsg: `The field id was found poorly formatted.`) or (errMsg: `The field groupName already exists.`)
+- Default Unauthorized Interaction Res *(This will be returned if the user is not logged in.)*
