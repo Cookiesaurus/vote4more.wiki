@@ -1,6 +1,6 @@
 ## createUser() 
 | Parameter Name | Data Type |
-| ---- | ----------- |c
+| ---- | ----------- |
 | id | `number` |
 | firstName | `string` |
 | lastName | `string` |
