@@ -10,6 +10,8 @@
 | type | `number from 0-3` |
 
 Creates a user.
+
+
 ### Returns
 
 - Default Success Response
