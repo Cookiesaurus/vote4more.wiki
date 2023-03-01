@@ -91,7 +91,7 @@ Updates an existing Ballot in the database.
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
 - Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
 
-### getBallot(...args)
+## getBallot(...args)
 
 | Parameter Name | Data Type |
 | ---- | ----------- |
