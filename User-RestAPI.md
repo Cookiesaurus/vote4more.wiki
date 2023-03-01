@@ -11,11 +11,9 @@
 
 Creates a user.
 
-
 ### Returns
 
 - Default Success Response
-
 
 ## getUser()
 | Parameter Name | Data Type |
@@ -24,9 +22,15 @@ Creates a user.
 
 Returns a user record.
 
+### Constraints
+
+- id must exist in the user array
+
 ### Returns
 
 - Default Success Response
+- Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
+- Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
 
 ## getUsers() 
 | Parameter Name | Data Type |
@@ -35,9 +39,16 @@ Returns a user record.
 
 Gets multiple users from a user array.
 
+### Constraints
+
+- user array must exist
+
 ### Returns
 
 - Default Success Response
+- Default Id Not Found Res (errMsg: `Unable to find the given users with ids of ${array[id]}.`)
+- Default Unauthorized Interaction Res *This will be returned if the users don't exist.*
+
 
 ## updateUser() 
 | Parameter Name | Data Type |
@@ -48,9 +59,16 @@ Gets multiple users from a user array.
 
 Updates a field of a given user.
 
+### Constraints
+
+- id must exist in the user array
+
 ### Returns
 
 - Default Success Response
+- Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
+- Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
+
 
 ## deleteUser()
 | Parameter Name | Data Type |
@@ -59,9 +77,16 @@ Updates a field of a given user.
 
 Deletes a user.
 
+### Constraints
+
+- id must exist in the user array
+
 ### Returns
 
 - Default Success Response
+- Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
+- Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
+
 
 ## upgradeVoter()
 | Parameter Name | Data Type |
@@ -70,9 +95,15 @@ Deletes a user.
 
 Upgrades a voter into an employee.
 
+### Constraints
+
+- id must exist in the user array
+
 ### Returns
 
 - Default Success Response
+- Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
+- Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
 
 ## upgradeEmployee()
 | Parameter Name | Data Type |
@@ -81,6 +112,12 @@ Upgrades a voter into an employee.
 
 Upgrades an employee into an admin.
 
+### Constraints
+
+- id must exist in the user array
+
 ### Returns
 
 - Default Success Response
+- Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
+- Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
