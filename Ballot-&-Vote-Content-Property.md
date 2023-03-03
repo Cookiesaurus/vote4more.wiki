@@ -1,3 +1,5 @@
+The `Ballot` table contains the question info for a ballot while the `Vote` table contains the selection info provided by the user for the same ballot. This relationship is why ballots are immutable after the editing stage.
+
 ### `Ballot` Table Example
 
 ```json
