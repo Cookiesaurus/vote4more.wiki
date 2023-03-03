@@ -1,4 +1,4 @@
-General `content` property:
+### `Ballot` Table Example
 
 ```json
 {
@@ -51,10 +51,13 @@ General `content` property:
 }
 ```
 
-Example 
+### `Vote` Table Example
+
+Each selection maps to the original question via it's index, therefore, the order of questions must be preserved.
+ 
 ```json
 {
-  selections: [ // Each selection maps to the original question via it's index, therefore, the order of questions must be preserved.
+  selections: [
     [ 0 ],
     [ 1, 2 ],
     [ 1 ]
