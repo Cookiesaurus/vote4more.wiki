@@ -3,7 +3,6 @@ The following are generic responses called by several functions throughout the a
 ### Default Success Res
 ```json
 {
-  "status": 200,
   "message": "ok"
 }
 ```
@@ -11,7 +10,6 @@ The following are generic responses called by several functions throughout the a
 ### Default Not Found Res
 ```json
 {
-  "status": 404
   "message": "404 Not Found"
 }
 ```
@@ -20,7 +18,6 @@ The following are generic responses called by several functions throughout the a
 Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
 {
-  "status": 404
   "message": errMsg
 }
 ```
@@ -29,7 +26,6 @@ Where *errMsg* is a string literal parameter sent from the calling function.
 Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
 {
-  "status": 400
   "message": errMsg
 }
 ```
@@ -38,7 +34,6 @@ Where *errMsg* is a string literal parameter sent from the calling function.
 Where *errMsg* is a string literal parameter sent from the calling function.
 ```json
 {
-  "status": 401
   "message": errMsg
 }
 ```
