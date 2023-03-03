@@ -28,7 +28,7 @@ General `content` property:
 ```
 
 Example 
-```
+```json
 {
   selections: [ // Each selection maps to the original question via it's index, therefore, the order of questions must be preserved.
     [ 0 ],
