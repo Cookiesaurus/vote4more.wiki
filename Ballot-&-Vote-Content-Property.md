@@ -7,9 +7,21 @@ General `content` property:
             "title": "...",
             "type": "radio", // Valid values include "radio" or "multi"
             "options": [
-                "Option 1",
-                "Option 2",
-                "Option 3"
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                }
             ],
             "writeIn": "..." // Value may be omitted from presentation if write-ins are disabled for this ballot
         },
@@ -17,9 +29,21 @@ General `content` property:
             "title": "...",
             "type": "multi", // Multi means the *selection* array can contain more than 1 element
             "options": [
-                "Option 1",
-                "Option 2",
-                "Option 3"
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                }
             ],
             "writeIn": "..."
         }
