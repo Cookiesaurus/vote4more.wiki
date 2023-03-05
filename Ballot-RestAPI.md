@@ -182,6 +182,8 @@ Deletes an existing Ballot in the database.
 | content | <a href="Ballot-&-Vote-Content-Property">See More</a> |
 | enableWriteIn | `boolean` |
 
+Validates the following constraints the delegates to the Data Layer.
+
 ### Constraints
 - *creationDate* must occur before the *openingDate*.
 - *openingDate* must occur before the *completionDate*.
@@ -207,7 +209,7 @@ Deletes an existing Ballot in the database.
 | content | <a href="Ballot-&-Vote-Content-Property">See More</a> |
 | enableWriteIn | `boolean` |
 
-Updates an existing Ballot in the database.
+Validates the following constraints and delegates to the Data Layer.
 
 ### Constraints
 - *id* must reference an existing ballot.
@@ -223,7 +225,7 @@ Updates an existing Ballot in the database.
 | ---- | ----------- |
 | id | `number` |
 
-Returns a specific Ballot object.
+Validates the following constraint(s) and delegates to the Data Layer.
 
 ### Constraints
 - *id* must reference an existing ballot.
