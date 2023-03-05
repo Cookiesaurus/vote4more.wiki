@@ -109,8 +109,54 @@ Handles an update request for a ballot.
   "message": "ok",
   "body": {
     "ballot": {
-      // Serialized Ballot object members
-    }
+    "Questions": [
+        {
+            "title": "...",
+            "type": "radio", // Valid values include "radio" or "multi"
+            "options": [
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                }
+            ],
+            "writeIn": "..." // Value may be omitted from presentation if write-ins are disabled for this ballot
+        },
+        {
+            "title": "...",
+            "type": "multi", // Multi means the *selection* array can contain more than 1 element
+            "options": [
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                },
+                {
+                    "OptionImg": "...",
+                    "OptionName": "...",
+                    "OptionDesc": "...",
+                }
+            ],
+            "writeIn": "..."
+        },
+        // More entries can exists below..
+    ]
+}
   }
 }
 ```
