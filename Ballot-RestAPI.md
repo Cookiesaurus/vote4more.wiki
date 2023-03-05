@@ -12,7 +12,7 @@
 | location | `string` |
 | voted | `Array<number>` |
 | groups | `Array<number>` |
-| content | `string` <a href="wiki/Ballot-&-Vote-Content-Property">See More</a> |
+| content | `string` <a href="Ballot-&-Vote-Content-Property">See More</a> |
 | enableWriteIn | `boolean` |
 
 | Meta | Value |
@@ -66,7 +66,7 @@ Inserts a ballot into the database.
 | location | `string` |
 | voted | `Array<number>` |
 | groups | `Array<number>` |
-| content | `string` |
+| content | `string` <a href="Ballot-&-Vote-Content-Property">See More</a> |
 | enableWriteIn | `boolean` |
 
 | Meta | Value |
