@@ -1,3 +1,5 @@
+All methods below reside within a *voted* endpoint like `api/voted`.
+
 ## hasVoted()
 
 | Parameter Name | Data Type |
