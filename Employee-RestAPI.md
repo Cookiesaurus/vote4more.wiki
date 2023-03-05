@@ -1,3 +1,5 @@
+All methods below reside within an *employee* endpoint like `api/employee`.
+
 ## addBallotID()
 
 | Parameter Name | Data Type |
