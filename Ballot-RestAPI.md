@@ -29,8 +29,8 @@ Inserts a ballot into the database.
 ### Constraints
 - *creationDate* must occur before the *openingDate*.
 - *openingDate* must occur before the *completionDate*.
-- *ownerId* must reference an existing employee.
-- *contributors* can be empty or must reference employees that exists within the database.
+- *ownerId* must reference an existing Employee.
+- *contributors* can be empty or must reference Employees that exists within the database.
 - *groups* must reference existing group(s).
 
 ### Returns
