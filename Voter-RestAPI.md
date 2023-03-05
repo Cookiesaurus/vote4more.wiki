@@ -1,3 +1,5 @@
+All methods below reside within a *voter* endpoint like `api/voter`.
+
 ## getVoters(...args)
 
 | Parameter Name | Data Type |
