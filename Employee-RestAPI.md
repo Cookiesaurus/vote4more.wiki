@@ -14,6 +14,10 @@ All methods below reside within an *employee* endpoint like `api/employee`.
 
 Adds all of the ballotIDs in the array to the array of Employee and skips over if it already is within the array.
 
+### Layer
+
+This function resides in the data access layer and is called from the business layer.
+
 ### Returns
 
 - Default Success Response
@@ -59,6 +63,10 @@ Adds all of the ballotIDs in the array to the array of Employee and skips over i
 
 Removes all ballotIDs that match between the ballotIDArray and the array of Employee.
 
+### Layer
+
+This function resides in the data access layer and is called from the business layer.
+
 ### Returns
 
 - Default Success Response(`Success: changes were made`)
@@ -103,6 +111,10 @@ Removes all ballotIDs that match between the ballotIDArray and the array of Empl
 
 Completely replaces the array within Employee with the array passed in
 
+### Layer
+
+This function resides in the data access layer and is called from the business layer.
+
 ### Returns
 
 - Default Success Response(`Success: changes were made`)
@@ -145,6 +157,10 @@ Completely replaces the array within Employee with the array passed in
 | Method | `GET` |
 
 Gets the all ballots that said employee has access to.
+
+### Layer
+
+This function resides in the data access layer and is called from the business layer.
 
 ### Returns
 
