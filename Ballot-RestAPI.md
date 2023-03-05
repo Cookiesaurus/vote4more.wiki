@@ -1,3 +1,5 @@
+All methods below reside within a *ballot* endpoint like `api/ballot`.
+
 ## createBallot(...args)
 
 | Parameter Name | Data Type |
