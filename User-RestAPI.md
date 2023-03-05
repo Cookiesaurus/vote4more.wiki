@@ -80,8 +80,6 @@ Updates a field of a given user.
 
 Deletes a user. 
 
-Is called by: `/api/users`
-
 ### Constraints
 
 - id must exist in the user array
