@@ -71,13 +71,14 @@ Updates a field of a given user.
 - Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
 - Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
 
-
 ## deleteUser()
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | id | `number` |
 
-Deletes a user.
+Deletes a user. 
+
+Is called by: `/api/users`
 
 ### Constraints
 
@@ -88,12 +89,6 @@ Deletes a user.
 - Default Success Response
 - Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
 - Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
-
-### Calls
-
-Is called by: `AdminDashboard.xx, UserSettings.xx`
-
-Calls: `getUsers(id)`
 
 ## upgradeVoter()
 | Parameter Name | Data Type |
