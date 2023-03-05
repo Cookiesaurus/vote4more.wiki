@@ -48,7 +48,8 @@ The `Ballot` table contains the question info for a ballot while the `Vote` tabl
                 }
             ],
             "writeIn": "..."
-        }
+        },
+        // More entries can exists below..
     ]
 }
 ```
