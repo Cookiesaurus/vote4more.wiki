@@ -1,3 +1,5 @@
+# Ballot Service Layer
+
 All methods below reside within a *ballot* endpoint like `api/ballot`.
 
 ## createBallot(...args)
@@ -176,3 +178,17 @@ Deletes an existing Ballot in the database.
 - Default Success Res **If a given id isn't found, success is still returned as the entity does not exists.**
 - Default Bad Request Res (errMsg: `The following field ${fieldName} is poorly formatted.`)
 - Default Unauthorized Interaction Res *This will be returned if the user is not logged in.*
+
+# Ballot Business Layer
+
+## deleteBallot(...args)
+
+| Parameter Name | Data Type |
+| ---- | ----------- |
+| id | `number` |
+
+Validates the 
+
+# Ballot Data Layer
+
+
