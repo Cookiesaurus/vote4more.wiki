@@ -14,7 +14,7 @@ All methods below reside within a *ballot* endpoint like `api/ballot`.
 | location | `string` |
 | voted | `Array<number>` |
 | groups | `Array<number>` |
-| content | `string` <a href="Ballot-&-Vote-Content-Property">See More</a> |
+| content | <a href="Ballot-&-Vote-Content-Property">See More</a> |
 | enableWriteIn | `boolean` |
 
 | Meta | Value |
@@ -68,7 +68,7 @@ Inserts a ballot into the database.
 | location | `string` |
 | voted | `Array<number>` |
 | groups | `Array<number>` |
-| content | `string` <a href="Ballot-&-Vote-Content-Property">See More</a> |
+| content | <a href="Ballot-&-Vote-Content-Property">See More</a> |
 | enableWriteIn | `boolean` |
 
 | Meta | Value |
