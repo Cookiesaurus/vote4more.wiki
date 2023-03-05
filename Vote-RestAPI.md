@@ -81,7 +81,11 @@ Returns a specific Vote object.
   "message": "ok",
   "body": {
     "vote": {
-      
+       [
+         [ 0 ],
+         [ 1, 2 ],
+         [ 1 ]
+       ]
     }
   }
 }
@@ -115,7 +119,19 @@ Returns all Votes associated with a single Ballot.
   "message": "ok",
   "body": {
     "votes": [
-      // Serialized Vote objects
+      {
+        [
+          [ 0 ],
+          [ 1, 2 ],
+          [ 1 ]
+        ]
+      },
+      {
+        [
+          [ 0 ],
+          [ 1, 2, 4 ]
+        ]
+      }
     ]
   }
 }
