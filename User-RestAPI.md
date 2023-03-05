@@ -89,6 +89,11 @@ Deletes a user.
 - Default Id Not Found Res (errMsg: `Unable to find the given user with an id of ${id}.`)
 - Default Unauthorized Interaction Res *This will be returned if the user does not exist.*
 
+### Calls
+
+Is called by: `AdminDashboard.xx, UserSettings.xx`
+
+Calls: `getUsers(id)`
 
 ## upgradeVoter()
 | Parameter Name | Data Type |
