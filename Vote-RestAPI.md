@@ -1,3 +1,5 @@
+All methods below reside within a *vote* endpoint like `api/vote`.
+
 ## createVote(...args)
 
 | Parameter Name | Data Type |
