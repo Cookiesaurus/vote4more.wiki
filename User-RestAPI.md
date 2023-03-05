@@ -1,4 +1,4 @@
-All methods below reside within a *ballot* endpoint like `api/user`.
+All methods below reside within a *user* endpoint like `api/user`.
 
 ## createUser() 
 | Parameter Name | Data Type |
