@@ -24,6 +24,8 @@ Creates a user.
 
 Returns a user record.
 
+Is called by: `[deleteUser()](https://github.com/Cookiesaurus/vote4more/wiki/User-RestAPI/deleteUser())`
+
 ### Constraints
 
 - id must exist in the user array
