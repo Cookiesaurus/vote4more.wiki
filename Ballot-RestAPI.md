@@ -10,6 +10,8 @@ All methods below reside within a *ballot* endpoint like `api/ballot`.
 | completionDate | `string` |
 | ownerId | `number` |
 | contributors | `Array<number>` |
+| candidate | `Array<User>` |
+| goals | `Array<string>` |
 | status | `string` |
 | location | `string` |
 | voted | `Array<number>` |
