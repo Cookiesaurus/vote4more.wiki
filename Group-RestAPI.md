@@ -1,3 +1,5 @@
+All methods below reside within a *group* endpoint like `api/group`.
+
 ## createGroup(...args)
 | Parameter Name | Data Type | 
 | ----- | ------ |
