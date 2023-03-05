@@ -1,5 +1,9 @@
 The `Ballot` table contains the question info for a ballot while the `Vote` table contains the selection info provided by the user for the same ballot. This relationship is why ballots are immutable after the editing stage.
 
+How will you specify which offices, candidates, and ballot initiatives are in each ballot?
+
+Each *option* can have their *candidate's* name specified in the `OptionName` or `OptionDesc`.
+
 ### `Ballot` Table Example
 
 ```json
