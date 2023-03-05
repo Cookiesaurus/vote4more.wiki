@@ -3,7 +3,7 @@
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | ballotId | `number` |
-| content| `string` |
+| content| <a href="Ballot-&-Vote-Content-Property">See More</a> |
 
 | Meta | Value |
 | ---- | ----- |
@@ -35,7 +35,7 @@ Inserts a Vote into the database associated with a Ballot.
 | Parameter Name | Data Type |
 | ---- | ----------- |
 | ballotId | `number` |
-| content | `string` |
+| content | <a href="Ballot-&-Vote-Content-Property">See More</a> |
 
 | Meta | Value |
 | ---- | ----- |
@@ -81,7 +81,7 @@ Returns a specific Vote object.
   "message": "ok",
   "body": {
     "vote": {
-      // Serialized vote object members
+      
     }
   }
 }
