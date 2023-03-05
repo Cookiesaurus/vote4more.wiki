@@ -59,7 +59,7 @@ Each selection maps to the original question via it's index, therefore, the orde
  
 ```json
 {
-  selections: [
+  [
     [ 0 ],
     [ 1, 2 ],
     [ 1 ]
