@@ -1,5 +1,7 @@
 ## Generic Responses
+
 The following are generic responses called by several functions throughout the application:
+
 ### Default Success Res
 ```json
 {
