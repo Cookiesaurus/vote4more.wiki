@@ -24,7 +24,7 @@ Creates a user.
 
 Returns a user record.
 
-Is called by: `[deleteUser()](https://github.com/Cookiesaurus/vote4more/wiki/User-RestAPI#deleteuser)`
+Is called by: [`deleteUser()`](https://github.com/Cookiesaurus/vote4more/wiki/User-RestAPI#deleteuser)
 
 ### Constraints
 
