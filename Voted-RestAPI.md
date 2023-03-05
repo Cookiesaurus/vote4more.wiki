@@ -62,6 +62,10 @@ This function resides in the data access layer and is called from the business l
 
 Checks if all of the ids in the array have voted or not
 
+### Layer
+
+This function resides in the data access layer and is called from the business layer.
+
 ### Returns
 
 - Default Success Response
