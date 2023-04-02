@@ -100,6 +100,7 @@ Upgrades a voter into an employee.
 ### Constraints
 
 - id must exist in the user array
+- derivedType must be 0 (Voter)
 
 ### Returns
 
@@ -117,6 +118,7 @@ Upgrades an employee into an admin.
 ### Constraints
 
 - id must exist in the user array
+- derivedType must be 1 (Employee)
 
 ### Returns
 
